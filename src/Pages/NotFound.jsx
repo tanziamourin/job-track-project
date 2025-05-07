@@ -1,14 +1,13 @@
 import React, { useEffect } from "react";
-
+import { Link } from "react-router-dom"; // Import Link for routing
 
 const NotFound = () => {
-
   useEffect(() => {
-      document.title = "NotFound | JobTrack";
-    }, []); 
+    document.title = "NotFound | JobTrack";
+  }, []);
+
   return (
     <section className="flex items-center h-full sm:p-16 dark:bg-gray-50 dark:text-gray-800">
-         
       <div className="container flex flex-col items-center justify-center px-5 mx-auto my-8 space-y-8 text-center sm:max-w-md">
         <svg
           xmlns="http://www.w3.org/2000/svg"
@@ -38,13 +37,12 @@ const NotFound = () => {
         <p className="text-3xl">
           Looks like our services are currently offline
         </p>
-        <a
-          rel="noopener noreferrer"
-           to="/home"
-          className="px-8 py-3 font-semibold rounded dark:bg-violet-600 dark:text-gray-50"
+        <Link
+          to="/"
+          className="px-8 py-3 font-semibold rounded btn border-blue-950  text-accent"
         >
           Back to homepage
-        </a>
+        </Link>
       </div>
     </section>
   );

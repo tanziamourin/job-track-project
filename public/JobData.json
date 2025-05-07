@@ -11,7 +11,7 @@
       {
         "id": "job-201",
         "title": "Mechanical Design Engineer",
-        "bannerImage": "https://example.com/banners/tesla-engineer.jpg",
+        "bannerImage": "https://i.ibb.co.com/MyG61Pxf/septian-setiawan-x2y2rz-LMKi-A-unsplash.jpg",
         "location": "Fremont, CA",
         "salary": "$95,000 - $140,000",
         "jobType": "Full-time",
@@ -36,7 +36,7 @@
       {
         "id": "job-301",
         "title": "Investment Banking Analyst",
-        "bannerImage": "https://example.com/banners/jpmorgan-banking.jpg",
+        "bannerImage": "https://i.ibb.co.com/MyG61Pxf/septian-setiawan-x2y2rz-LMKi-A-unsplash.jpghttps://i.ibb.co.com/fVcS28nZ/jakub-zerdzicki-QZw8l2x-O5xw-unsplash.jpg",
         "location": "New York, NY",
         "salary": "$110,000 - $130,000",
         "jobType": "Full-time",
@@ -51,7 +51,7 @@
       {
         "id": "job-302",
         "title": "Cloud Security Engineer",
-        "bannerImage": "https://example.com/banners/jpmorgan-cloud.jpg",
+        "bannerImage": "https://i.ibb.co.com/v4Dm5KQX/nguyen-dang-hoang-nhu-F-5-Ux-ARmads-unsplash.jpg",
         "location": "Columbus, OH",
         "salary": "$125,000 - $160,000",
         "jobType": "Full-time",
@@ -76,7 +76,7 @@
       {
         "id": "job-401",
         "title": "Registered Nurse (ICU)",
-        "bannerImage": "https://example.com/banners/mayo-nurse.jpg",
+        "bannerImage": "https://i.ibb.co.com/C5tPb6Gd/medicalert-uk-Xjly-FT-ibd0-unsplash.jpg",
         "location": "Phoenix, AZ",
         "salary": "$75,000 - $95,000",
         "jobType": "Full-time",
@@ -101,7 +101,7 @@
       {
         "id": "job-501",
         "title": "Learning Experience Designer",
-        "bannerImage": "https://example.com/banners/coursera-learning.jpg",
+        "bannerImage": "https://i.ibb.co.com/4Rk0kGjy/kelly-sikkema-ks0-Z4oe-Fi-Ok-unsplash.jpg",
         "location": "Remote (US)",
         "salary": "$85,000 - $115,000",
         "jobType": "Full-time",
@@ -116,7 +116,7 @@
       {
         "id": "job-502",
         "title": "Data Scientist",
-        "bannerImage": "https://example.com/banners/coursera-data.jpg",
+        "bannerImage": "https://i.ibb.co.com/nMHyLKq6/boitumelo-m034t-Y1-Ko-ZA-unsplash.jpg",
         "location": "Mountain View, CA",
         "salary": "$140,000 - $180,000",
         "jobType": "Full-time",
@@ -141,7 +141,7 @@
       {
         "id": "job-601",
         "title": "Supply Chain Analyst",
-        "bannerImage": "https://example.com/banners/fedex-supplychain.jpg",
+        "bannerImage": "https://i.ibb.co.com/2YN7Lmrv/chuttersnap-xewrf-LD8em-E-unsplash.jpg",
         "location": "Dallas, TX",
         "salary": "$70,000 - $90,000",
         "jobType": "Full-time",
@@ -166,7 +166,7 @@
       {
         "id": "job-701",
         "title": "Digital Marketing Manager",
-        "bannerImage": "https://example.com/banners/ogilvy-marketing.jpg",
+        "bannerImage": "https://i.ibb.co.com/9X68BwZ/merakist-jyo-Sxj-UE22g-unsplash.jpg",
         "location": "Chicago, IL",
         "salary": "$90,000 - $120,000",
         "jobType": "Full-time",
@@ -181,7 +181,7 @@
       {
         "id": "job-702",
         "title": "Creative Director",
-        "bannerImage": "https://example.com/banners/ogilvy-creative.jpg",
+        "bannerImage": "https://i.ibb.co.com/m5DC0JDV/kyle-loftus-j-A7i-WRa-Jru-A-unsplash.jpg",
         "location": "Miami, FL",
         "salary": "$150,000 - $200,000",
         "jobType": "Full-time",
@@ -206,7 +206,7 @@
       {
         "id": "job-801",
         "title": "Forward Deployed Engineer",
-        "bannerImage": "https://example.com/banners/palantir-engineer.jpg",
+        "bannerImage": "https://i.ibb.co.com/3yxYh5qz/lincoln-holley-8-Azij7oy3-ZU-unsplash.jpg",
         "location": "Washington, DC",
         "salary": "$160,000 - $220,000",
         "jobType": "Full-time",
@@ -231,7 +231,7 @@
       {
         "id": "job-901",
         "title": "Threat Intelligence Analyst",
-        "bannerImage": "https://example.com/banners/crowdstrike-threat.jpg",
+        "bannerImage": "https://i.ibb.co.com/HfRDnynD/eduardo-pastor-Nv-Y-g-Zs-Jt7-U-unsplash.jpg",
         "location": "Remote (US)",
         "salary": "$110,000 - $150,000",
         "jobType": "Full-time",
@@ -246,7 +246,7 @@
       {
         "id": "job-902",
         "title": "Sales Engineer",
-        "bannerImage": "https://example.com/banners/crowdstrike-sales.jpg",
+        "bannerImage": "https://i.ibb.co.com/k6SKCk1q/fotos-a-G-Hh-Gao-v-M-unsplash.jpg",
         "location": "Boston, MA",
         "salary": "$130,000 - $170,000",
         "jobType": "Full-time",
@@ -271,7 +271,7 @@
       {
         "id": "job-1001",
         "title": "Commercial Real Estate Broker",
-        "bannerImage": "https://example.com/banners/cbre-broker.jpg",
+        "bannerImage": "https://i.ibb.co.com/gp0g9SK/kostiantyn-li-1s-CXw-Voq-KAw-unsplash.jpg",
         "location": "Chicago, IL",
         "salary": "Commission-based ($200K+ OTE)",
         "jobType": "Full-time",
@@ -286,7 +286,7 @@
       {
         "id": "job-1002",
         "title": "Facilities Manager",
-        "bannerImage": "https://example.com/banners/cbre-facilities.jpg",
+        "bannerImage": "https://i.ibb.co.com/V6nFdFk/andy-kuo-ef4g4xp-Lou-I-unsplash.jpg",
         "location": "Houston, TX",
         "salary": "$85,000 - $110,000",
         "jobType": "Full-time",
