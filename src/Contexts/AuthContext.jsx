@@ -1,4 +1,4 @@
-// src/contexts/AuthContext.jsx
+
 import { createContext, useEffect, useState } from "react";
 import {
   createUserWithEmailAndPassword,
@@ -20,7 +20,7 @@ const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const unsubscribe = onAuthStateChanged(auth, currentUser => {
+    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
       setLoading(false);
     });
@@ -36,12 +36,15 @@ const AuthProvider = ({ children }) => {
     setUser({ ...result.user });
   };
 
-  const login = (email, password) => signInWithEmailAndPassword(auth, email, password);
+  const login = (email, password) =>
+    signInWithEmailAndPassword(auth, email, password);
   const googleLogin = () => signInWithPopup(auth, provider);
   const logout = () => signOut(auth);
 
   return (
-    <AuthContext.Provider value={{ user, register, login, googleLogin, logout, loading }}>
+    <AuthContext.Provider
+      value={{ user, register, login, googleLogin, logout, loading }}
+    >
       {children}
     </AuthContext.Provider>
   );

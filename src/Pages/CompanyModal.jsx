@@ -1,19 +1,15 @@
-import React, { useEffect } from 'react';
-
+import React, { useEffect } from "react";
 
 const CompanyModal = ({ company, onClose }) => {
-
-      useEffect(() => {
-        document.title = "Company Details | JobTrack";
-      }, []);
+  useEffect(() => {
+    document.title = "Company Details | JobTrack";
+  }, []);
   return (
-    <div 
+    <div
       className="fixed inset-0 bg-black/30 backdrop-blur-sm flex justify-center items-start overflow-y-auto py-10 z-50"
       onClick={onClose}
     >
-
-      
-      <div 
+      <div
         className="bg-white p-6 rounded-lg w-full max-w-2xl mx-4 relative"
         onClick={(e) => e.stopPropagation()}
       >
@@ -29,9 +25,9 @@ const CompanyModal = ({ company, onClose }) => {
         {/* Company Header */}
         <div className="flex items-start mb-6 border-b pb-4">
           {company.logo && (
-            <img 
-              src={company.logo} 
-              alt={`${company.name} logo`} 
+            <img
+              src={company.logo}
+              alt={`${company.name} logo`}
               className="h-16 w-16 object-contain mr-4"
             />
           )}
@@ -41,9 +37,9 @@ const CompanyModal = ({ company, onClose }) => {
             <p className="text-sm mt-2">
               <span className="font-medium">Location:</span> {company.location}
             </p>
-            <a 
-              href={company.website} 
-              target="_blank" 
+            <a
+              href={company.website}
+              target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 hover:underline text-sm"
             >
@@ -93,7 +89,9 @@ const CompanyModal = ({ company, onClose }) => {
                     <h5 className="font-medium text-gray-900">Requirements:</h5>
                     <ul className="list-disc pl-5 mt-1 space-y-1">
                       {job.requirements.map((req, index) => (
-                        <li key={index} className="text-sm text-gray-700">{req}</li>
+                        <li key={index} className="text-sm text-gray-700">
+                          {req}
+                        </li>
                       ))}
                     </ul>
                   </div>
@@ -102,7 +100,9 @@ const CompanyModal = ({ company, onClose }) => {
             ))}
           </div>
         ) : (
-          <p className="text-gray-500">No current job openings at this company.</p>
+          <p className="text-gray-500">
+            No current job openings at this company.
+          </p>
         )}
       </div>
     </div>

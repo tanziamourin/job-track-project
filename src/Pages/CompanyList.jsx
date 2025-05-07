@@ -1,6 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import CompanyModal from './CompanyModal';
-import { Helmet } from "react-helmet-async";
+import React, { useState, useEffect } from "react";
+import CompanyModal from "./CompanyModal";
 import { motion } from "framer-motion";
 
 const CompanyList = () => {
@@ -10,10 +9,10 @@ const CompanyList = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch('/JobData.json')
+    fetch("/JobData.json")
       .then((response) => {
         if (!response.ok) {
-          throw new Error('Failed to fetch data');
+          throw new Error("Failed to fetch data");
         }
         return response.json();
       })
@@ -22,7 +21,7 @@ const CompanyList = () => {
         setLoading(false);
       })
       .catch((error) => {
-        console.error('Error fetching data:', error);
+        console.error("Error fetching data:", error);
         setError(error.message);
         setLoading(false);
       });
@@ -42,9 +41,7 @@ const CompanyList = () => {
 
   return (
     <div className="max-w-6xl mx-auto px-4 py-10">
-      <Helmet>
-        <title>Companies | JobTrack</title>
-      </Helmet>
+
 
       {/* Animated heading */}
       <motion.h1

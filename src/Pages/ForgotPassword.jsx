@@ -1,4 +1,4 @@
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router";
 import { useState, useEffect } from "react";
 
 
@@ -18,7 +18,6 @@ const ForgotPassword = () => {
       return;
     }
 
-    // Redirect to Gmail for simulation
     window.open("https://mail.google.com", "_blank");
   };
 

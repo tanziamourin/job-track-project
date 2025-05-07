@@ -3,7 +3,6 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
-
 const reviews = [
   {
     name: "Alice Johnson",
@@ -38,7 +37,9 @@ const CustomerReviews = () => {
 
   return (
     <section className="py-16 px-4 ">
-      <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-16">Success Stories</h2>
+      <h2 className="text-3xl md:text-4xl font-bold text-center text-gray-800 mb-16">
+        Success Stories
+      </h2>
       <div className="max-w-3xl mx-auto">
         <Slider {...settings}>
           {reviews.map((review, index) => (

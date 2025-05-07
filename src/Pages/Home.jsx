@@ -6,15 +6,14 @@ import CustomerReviews from "./CustomerReviews";
 import Statistics from "../Components/Statistics";
 
 const Home = () => {
-     useEffect(() => {
-            document.title = "Home | JobTrack";
-          }, []);
+  useEffect(() => {
+    document.title = "Home | JobTrack";
+  }, []);
   return (
     <div>
-     
       <Hero></Hero>
       <CompanyList></CompanyList>
-      <CustomerReviews></CustomerReviews> 
+      <CustomerReviews></CustomerReviews>
       <Statistics></Statistics>
     </div>
   );

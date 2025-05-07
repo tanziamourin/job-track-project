@@ -1,5 +1,4 @@
-import React, { useEffect } from 'react';
-
+import React, { useEffect } from "react";
 
 const About = () => {
   useEffect(() => {
@@ -8,16 +7,19 @@ const About = () => {
 
   return (
     <section className="py-16 px-6 md:px-16 lg:px-32">
-
       <div className="max-w-6xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
-        
         {/* Text Content */}
         <div className="lg:w-1/2">
           <h2 className="text-4xl font-bold text-gray-800 mb-6">
-            About  <span className="text-[#003366]">  JobTrack</span>
+            About <span className="text-[#003366]"> JobTrack</span>
           </h2>
           <p className="text-gray-700 text-lg mb-6">
-            JobTrack is your trusted companion in the job-seeking journey. Whether you're a recent graduate or a seasoned professional, JobTrack helps you explore verified job listings, connect with top companies, and apply with ease. Our platform streamlines the entire hiring process, making job hunting smarter, faster, and more effective.
+            JobTrack is your trusted companion in the job-seeking journey.
+            Whether you're a recent graduate or a seasoned professional,
+            JobTrack helps you explore verified job listings, connect with top
+            companies, and apply with ease. Our platform streamlines the entire
+            hiring process, making job hunting smarter, faster, and more
+            effective.
           </p>
           <ul className="list-disc list-inside text-gray-600 space-y-2">
             <li>Browse jobs from top companies in real-time</li>

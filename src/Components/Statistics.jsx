@@ -30,10 +30,11 @@ const Statistics = () => {
     <section className="my-16    py-16">
       <div className="text-center mb-12 px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-gray-800 dark:text-white mb-10">
-        Empowering Careers With Real Results
+          Empowering Careers With Real Results
         </h2>
         <p className="text-gray-600 dark:text-gray-300 max-w-xl mx-auto">
-          Empowering job seekers and employers with verified listings, fast applications, and real success.
+          Empowering job seekers and employers with verified listings, fast
+          applications, and real success.
         </p>
       </div>
 
@@ -47,7 +48,9 @@ const Statistics = () => {
             <h3 className="text-3xl font-bold text-gray-900 dark:text-white">
               <CountUp end={stat.value} duration={3} />+
             </h3>
-            <p className="text-gray-600 dark:text-gray-300 mt-2">{stat.label}</p>
+            <p className="text-gray-600 dark:text-gray-300 mt-2">
+              {stat.label}
+            </p>
           </div>
         ))}
       </div>

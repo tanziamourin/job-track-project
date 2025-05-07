@@ -64,11 +64,11 @@ const Register = () => {
     document.title = "Register | JobTrack";
   }, []);
   return (
-    <section className="max-w-md mx-auto p-6 rounded-lg shadow-md bg-white mt-10">
+    <section className="max-w-md mx-auto p-6 rounded-lg shadow-md bg-white mt-10 ">
       <h2 className="text-3xl font-bold text-center mb-6 text-[#003366]">
         Create Account
       </h2>
-      <form onSubmit={handleRegister} className="space-y-4">
+      <form onSubmit={handleRegister} className="space-y-4 ">
         <input
           type="text"
           name="name"

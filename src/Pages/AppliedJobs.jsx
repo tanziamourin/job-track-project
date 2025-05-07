@@ -1,6 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { useEffect } from "react";
 
-import { Link } from 'react-router';
+import { Link } from "react-router";
 
 const AppliedJobs = () => {
   useEffect(() => {
@@ -9,22 +9,14 @@ const AppliedJobs = () => {
 
   return (
     <div className="p-4 lg:p-8 text-center text-primary mt-16">
+      <h2 className="text-2xl font-semibold mb-6 text-primary">Applied Jobs</h2>
 
-
-      <h2
-        className="text-2xl font-semibold mb-6 text-primary"
-      >
-        Applied Jobs
-      </h2>
-
-    
-        <div
-          className=""
-        >
-          <p>You haven’t applied to any jobs yet.</p>
-          <Link to="/"className='btn hover:bg-[#003366]  mt-10  text-accent  ' >Go to Home Page</Link>
-        </div>
-     
+      <div className="">
+        <p>You haven’t applied to any jobs yet.</p>
+        <Link to="/" className="btn hover:bg-[#003366]  mt-10  text-accent  ">
+          Go to Home Page
+        </Link>
+      </div>
     </div>
   );
 };
