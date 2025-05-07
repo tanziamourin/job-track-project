@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+@plugin "daisyui";
+
+ body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom right, #E0F2FF, #FFFFFF);
+ }
+ .text-primary{
+    color: #003366;
+ }
+ .text-accent{
+    color: #66B3FF;
+ }

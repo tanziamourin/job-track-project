@@ -1,0 +1,303 @@
+[
+
+  {
+    "id": "1",
+    "name": "Tesla",
+    "logo": "https://logo.clearbit.com/tesla.com",
+    "location": "Austin, TX",
+    "website": "https://www.tesla.com/careers",
+    "industry": "Automotive",
+    "jobs": [
+      {
+        "id": "job-201",
+        "title": "Mechanical Design Engineer",
+        "bannerImage": "https://example.com/banners/tesla-engineer.jpg",
+        "location": "Fremont, CA",
+        "salary": "$95,000 - $140,000",
+        "jobType": "Full-time",
+        "description": "Design and develop mechanical systems for electric vehicles.",
+        "requirements": [
+          "BS in Mechanical Engineering",
+          "3+ years CAD experience (SolidWorks)",
+          "GD&T knowledge",
+          "Manufacturing process understanding"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "JPMorgan Chase",
+    "logo": "https://logo.clearbit.com/jpmorganchase.com",
+    "location": "New York, NY",
+    "website": "https://careers.jpmorgan.com",
+    "industry": "Financial Services",
+    "jobs": [
+      {
+        "id": "job-301",
+        "title": "Investment Banking Analyst",
+        "bannerImage": "https://example.com/banners/jpmorgan-banking.jpg",
+        "location": "New York, NY",
+        "salary": "$110,000 - $130,000",
+        "jobType": "Full-time",
+        "description": "Provide financial analysis for M&A and capital raising transactions.",
+        "requirements": [
+          "Bachelor's in Finance/Economics",
+          "2+ years IB experience",
+          "Advanced Excel skills",
+          "Financial modeling certification"
+        ]
+      },
+      {
+        "id": "job-302",
+        "title": "Cloud Security Engineer",
+        "bannerImage": "https://example.com/banners/jpmorgan-cloud.jpg",
+        "location": "Columbus, OH",
+        "salary": "$125,000 - $160,000",
+        "jobType": "Full-time",
+        "description": "Implement security controls for cloud-native applications.",
+        "requirements": [
+          "AWS/Azure/GCP certification",
+          "Python scripting experience",
+          "CISSP or CISM preferred",
+          "Financial services background"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Mayo Clinic",
+    "logo": "https://logo.clearbit.com/mayoclinic.org",
+    "location": "Rochester, MN",
+    "website": "https://jobs.mayoclinic.org",
+    "industry": "Healthcare",
+    "jobs": [
+      {
+        "id": "job-401",
+        "title": "Registered Nurse (ICU)",
+        "bannerImage": "https://example.com/banners/mayo-nurse.jpg",
+        "location": "Phoenix, AZ",
+        "salary": "$75,000 - $95,000",
+        "jobType": "Full-time",
+        "description": "Provide critical care to patients in intensive care units.",
+        "requirements": [
+          "Active RN license",
+          "2+ years ICU experience",
+          "ACLS/BLS certification",
+          "BSN degree"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Coursera",
+    "logo": "https://logo.clearbit.com/coursera.org",
+    "location": "Mountain View, CA",
+    "website": "https://www.coursera.org/careers",
+    "industry": "Education Technology",
+    "jobs": [
+      {
+        "id": "job-501",
+        "title": "Learning Experience Designer",
+        "bannerImage": "https://example.com/banners/coursera-learning.jpg",
+        "location": "Remote (US)",
+        "salary": "$85,000 - $115,000",
+        "jobType": "Full-time",
+        "description": "Design engaging online courses for global learners.",
+        "requirements": [
+          "Master's in Education preferred",
+          "3+ years instructional design",
+          "Articulate 360 experience",
+          "Learning analytics knowledge"
+        ]
+      },
+      {
+        "id": "job-502",
+        "title": "Data Scientist",
+        "bannerImage": "https://example.com/banners/coursera-data.jpg",
+        "location": "Mountain View, CA",
+        "salary": "$140,000 - $180,000",
+        "jobType": "Full-time",
+        "description": "Analyze learning patterns to improve course effectiveness.",
+        "requirements": [
+          "PhD in Data Science/Statistics",
+          "Python/R proficiency",
+          "EdTech experience",
+          "TensorFlow/PyTorch skills"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "FedEx",
+    "logo": "https://logo.clearbit.com/fedex.com",
+    "location": "Memphis, TN",
+    "website": "https://careers.fedex.com",
+    "industry": "Logistics",
+    "jobs": [
+      {
+        "id": "job-601",
+        "title": "Supply Chain Analyst",
+        "bannerImage": "https://example.com/banners/fedex-supplychain.jpg",
+        "location": "Dallas, TX",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Optimize logistics networks using data-driven approaches.",
+        "requirements": [
+          "Bachelor's in Supply Chain Management",
+          "Tableau/Power BI experience",
+          "SQL proficiency",
+          "APICS certification"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Ogilvy",
+    "logo": "https://logo.clearbit.com/ogilvy.com",
+    "location": "New York, NY",
+    "website": "https://www.ogilvy.com/careers",
+    "industry": "Marketing",
+    "jobs": [
+      {
+        "id": "job-701",
+        "title": "Digital Marketing Manager",
+        "bannerImage": "https://example.com/banners/ogilvy-marketing.jpg",
+        "location": "Chicago, IL",
+        "salary": "$90,000 - $120,000",
+        "jobType": "Full-time",
+        "description": "Lead digital campaigns for Fortune 500 clients.",
+        "requirements": [
+          "7+ years digital marketing",
+          "Google Ads/Meta Ads certified",
+          "Analytics implementation",
+          "Team management"
+        ]
+      },
+      {
+        "id": "job-702",
+        "title": "Creative Director",
+        "bannerImage": "https://example.com/banners/ogilvy-creative.jpg",
+        "location": "Miami, FL",
+        "salary": "$150,000 - $200,000",
+        "jobType": "Full-time",
+        "description": "Oversee creative development for major brands.",
+        "requirements": [
+          "10+ years agency experience",
+          "Award-winning portfolio",
+          "Bilingual (English/Spanish)",
+          "Client presentation skills"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Palantir",
+    "logo": "https://logo.clearbit.com/palantir.com",
+    "location": "Denver, CO",
+    "website": "https://www.palantir.com/careers",
+    "industry": "Data Analytics",
+    "jobs": [
+      {
+        "id": "job-801",
+        "title": "Forward Deployed Engineer",
+        "bannerImage": "https://example.com/banners/palantir-engineer.jpg",
+        "location": "Washington, DC",
+        "salary": "$160,000 - $220,000",
+        "jobType": "Full-time",
+        "description": "Implement data solutions for government clients.",
+        "requirements": [
+          "TS/SCI clearance required",
+          "Java/Python expertise",
+          "Big data technologies",
+          "Willingness to travel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "CrowdStrike",
+    "logo": "https://logo.clearbit.com/crowdstrike.com",
+    "location": "Austin, TX",
+    "website": "https://www.crowdstrike.com/careers",
+    "industry": "Cybersecurity",
+    "jobs": [
+      {
+        "id": "job-901",
+        "title": "Threat Intelligence Analyst",
+        "bannerImage": "https://example.com/banners/crowdstrike-threat.jpg",
+        "location": "Remote (US)",
+        "salary": "$110,000 - $150,000",
+        "jobType": "Full-time",
+        "description": "Investigate and analyze cyber threats.",
+        "requirements": [
+          "5+ years threat intelligence",
+          "Malware analysis skills",
+          "OSINT techniques",
+          "CISSP/GCIH certification"
+        ]
+      },
+      {
+        "id": "job-902",
+        "title": "Sales Engineer",
+        "bannerImage": "https://example.com/banners/crowdstrike-sales.jpg",
+        "location": "Boston, MA",
+        "salary": "$130,000 - $170,000",
+        "jobType": "Full-time",
+        "description": "Technical pre-sales for cybersecurity solutions.",
+        "requirements": [
+          "3+ years SE experience",
+          "Endpoint security knowledge",
+          "Demo presentation skills",
+          "Enterprise sales cycle"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "CBRE",
+    "logo": "https://logo.clearbit.com/cbre.com",
+    "location": "Los Angeles, CA",
+    "website": "https://www.cbre.com/careers",
+    "industry": "Real Estate",
+    "jobs": [
+      {
+        "id": "job-1001",
+        "title": "Commercial Real Estate Broker",
+        "bannerImage": "https://example.com/banners/cbre-broker.jpg",
+        "location": "Chicago, IL",
+        "salary": "Commission-based ($200K+ OTE)",
+        "jobType": "Full-time",
+        "description": "Lease and sell commercial properties in downtown market.",
+        "requirements": [
+          "Active real estate license",
+          "3+ years commercial experience",
+          "Client network",
+          "Market analysis skills"
+        ]
+      },
+      {
+        "id": "job-1002",
+        "title": "Facilities Manager",
+        "bannerImage": "https://example.com/banners/cbre-facilities.jpg",
+        "location": "Houston, TX",
+        "salary": "$85,000 - $110,000",
+        "jobType": "Full-time",
+        "description": "Oversee operations for Class A office buildings.",
+        "requirements": [
+          "CFM certification preferred",
+          "Vendor management",
+          "Budgeting experience",
+          "HVAC systems knowledge"
+        ]
+      }
+    ]
+  }
+]
