@@ -80,9 +80,9 @@ const MyProfile = () => {
             </button>
             <NavLink
               onClick={handleLogout}
-              className="mt-2 px-4 py-2 bg-gray-200 text-gray-700 rounded hover:bg-gray-300"
+              className="mt-2 px-4 py-2 bg-[#003366] hover:bg-[#005599] text-white rounded "
             >
-              <span className="flex">
+              <span className="flex gap-1">
                 {" "}
                 Logout <HiLogout className="mt-1 " />
               </span>
@@ -102,7 +102,7 @@ const MyProfile = () => {
                 id="name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="w-full px-4 py-2 border rounded-md focus:ring-2 focus:ring-amber-500"
+                className="w-full px-4 py-2 border rounded-md focus:ring-1 focus:ring-amber-500"
               />
             </div>
             <div>
@@ -117,7 +117,7 @@ const MyProfile = () => {
                 id="photoURL"
                 value={photoURL}
                 onChange={(e) => setPhotoURL(e.target.value)}
-                className="w-full px-4 py-2 border rounded-md focus:ring-2 focus:ring-amber-500"
+                className="w-full px-4 py-2 border rounded-md focus:ring-1 focus:ring-amber-500"
               />
             </div>
             <div className="flex justify-between">

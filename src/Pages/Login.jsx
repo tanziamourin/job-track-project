@@ -79,7 +79,7 @@ const Login = () => {
         <button
           type="button"
           onClick={handleGoogle}
-          className="w-full bg-red-500 hover:bg-red-600 text-white p-3 rounded transition"
+          className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
         >
           Login with Google
         </button>
