@@ -1,23 +1,21 @@
-import React, { useContext, useEffect, useState } from 'react';
-import { Link, NavLink, useNavigate } from 'react-router';
-import { AuthContext } from '../Contexts/AuthContext';
-import { updateProfile } from 'firebase/auth';
+import React, { useContext, useEffect, useState } from "react";
+import { Link, NavLink, useNavigate } from "react-router";
+import { AuthContext } from "../Contexts/AuthContext";
+import { updateProfile } from "firebase/auth";
 import { HiLogout } from "react-icons/hi";
-// import { auth } from '../firebase/firebase.config';
-import toast from 'react-hot-toast';
-import { auth } from '../firebase.config';
-import { Helmet } from "react-helmet-async";
+
+import toast from "react-hot-toast";
+import { auth } from "../firebase.config";
 
 const MyProfile = () => {
-
   useEffect(() => {
     document.title = "My Profile | JobTrack";
-  }, []); 
-  
+  }, []);
+
   const { user, logout } = useContext(AuthContext);
   const [isEditing, setIsEditing] = useState(false);
-  const [name, setName] = useState(user?.displayName || '');
-  const [photoURL, setPhotoURL] = useState(user?.photoURL || '');
+  const [name, setName] = useState(user?.displayName || "");
+  const [photoURL, setPhotoURL] = useState(user?.photoURL || "");
   const navigate = useNavigate();
 
   const handleUpdateProfile = async (e) => {
@@ -25,22 +23,22 @@ const MyProfile = () => {
     try {
       await updateProfile(auth.currentUser, {
         displayName: name,
-        photoURL: photoURL
+        photoURL: photoURL,
       });
-      toast.success('Profile updated successfully');
+      toast.success("Profile updated successfully");
       setIsEditing(false);
     } catch (error) {
-      toast.error('Error updating profile: ' + error.message);
+      toast.error("Error updating profile: " + error.message);
     }
   };
 
   const handleLogout = async () => {
     try {
       await logout();
-      toast.success('Logged out successfully');
-      navigate('/login');
+      toast.success("Logged out successfully");
+      navigate("/login");
     } catch (error) {
-      toast.error('Error logging out: ' + error.message);
+      toast.error("Error logging out: " + error.message);
     }
   };
 
@@ -59,23 +57,24 @@ const MyProfile = () => {
 
   return (
     <div className="max-w-md mx-auto mt-10 p-6 bg-white shadow-md rounded-md">
-
       <h2 className="text-2xl font-bold mb-6 text-center">My Profile</h2>
 
       <div className="flex flex-col items-center mb-6">
         <img
-          src={user.photoURL || '/default-user.png'}
+          src={user.photoURL || "/default-user.png"}
           alt="Profile"
           className="w-24 h-24 rounded-full object-cover border-2 border-amber-500 mb-4"
         />
 
         {!isEditing ? (
           <>
-            <h3 className="text-xl font-semibold">{user.displayName || 'No Name'}</h3>
+            <h3 className="text-xl font-semibold">
+              {user.displayName || "No Name"}
+            </h3>
             <p className="text-sm text-gray-500">{user.email}</p>
             <button
               onClick={() => setIsEditing(true)}
-              className="mt-4 px-4 py-2 bg-amber-500 text-white rounded hover:bg-amber-600"
+              className="mt-4 px-4 py-2  rounded  bg-[#003366] hover:bg-[#005599] text-white "
             >
               Edit Profile
             </button>
@@ -83,13 +82,21 @@ const MyProfile = () => {
               onClick={handleLogout}
               className="mt-2 px-4 py-2 bg-gray-200 text-gray-700 rounded hover:bg-gray-300"
             >
-             <span className='flex'> Logout <HiLogout className='mt-1 ' /></span>
+              <span className="flex">
+                {" "}
+                Logout <HiLogout className="mt-1 " />
+              </span>
             </NavLink>
           </>
         ) : (
           <form onSubmit={handleUpdateProfile} className="w-full space-y-4">
             <div>
-              <label htmlFor="name" className="block text-sm text-gray-700 mb-1">Name</label>
+              <label
+                htmlFor="name"
+                className="block text-sm text-gray-700 mb-1"
+              >
+                Name
+              </label>
               <input
                 type="text"
                 id="name"
@@ -99,7 +106,12 @@ const MyProfile = () => {
               />
             </div>
             <div>
-              <label htmlFor="photoURL" className="block text-sm text-gray-700 mb-1">Photo URL</label>
+              <label
+                htmlFor="photoURL"
+                className="block text-sm text-gray-700 mb-1"
+              >
+                Photo URL
+              </label>
               <input
                 type="text"
                 id="photoURL"

@@ -2,13 +2,12 @@
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 const firebaseConfig = {
-  apiKey: "AIzaSyARUAE9pxxvql7TYSPs5Po2L7n1NWL5zeo",
-  authDomain: "job-track-project-1a445.firebaseapp.com",
-  projectId: "job-track-project-1a445",
-  storageBucket: "job-track-project-1a445.firebasestorage.app",
-  messagingSenderId: "950892499086",
-  appId: "1:950892499086:web:09ccad70e104a0306db9df",
-  measurementId: "G-2M1QFJC7Q0"
+  apiKey: import.meta.env.VITE_API_KEY,
+  authDomain: import.meta.env.VITE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_APP_ID,
 };
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
