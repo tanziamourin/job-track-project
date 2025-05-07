@@ -2,7 +2,6 @@ import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Contexts/AuthContext";
 import { useNavigate } from "react-router";
 import toast from "react-hot-toast";
-import { Helmet } from "react-helmet-async";
 
 const Register = () => {
   const { register, googleLogin } = useContext(AuthContext);
@@ -12,7 +11,7 @@ const Register = () => {
     email: "",
     password: "",
     confirm: "",
-    photo: ""
+    photo: "",
   });
 
   const handleChange = (e) =>
@@ -61,13 +60,14 @@ const Register = () => {
       toast.error(err.message);
     }
   };
-useEffect(() => {
-      document.title = "Register | JobTrack";
-    }, []); 
+  useEffect(() => {
+    document.title = "Register | JobTrack";
+  }, []);
   return (
     <section className="max-w-md mx-auto p-6 rounded-lg shadow-md bg-white mt-10">
-     
-      <h2 className="text-3xl font-bold text-center mb-6 text-[#003366]">Create Account</h2>
+      <h2 className="text-3xl font-bold text-center mb-6 text-[#003366]">
+        Create Account
+      </h2>
       <form onSubmit={handleRegister} className="space-y-4">
         <input
           type="text"
@@ -117,17 +117,14 @@ useEffect(() => {
         <button
           type="button"
           onClick={handleGoogle}
-          className="w-full bg-red-500 hover:bg-red-600 text-white p-3 rounded transition"
+          className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
         >
           Sign up with Google
         </button>
       </form>
       <div className="text-center mt-4 text-sm">
         Already have an account?{" "}
-        <a
-          href="/login"
-          className="text-[#003366] font-medium hover:underline"
-        >
+        <a href="/login" className="text-[#003366] font-medium hover:underline">
           Login here
         </a>
       </div>
