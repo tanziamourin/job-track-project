@@ -1,5 +1,6 @@
 import { useLocation } from "react-router";
 import { useState, useEffect } from "react";
+import forgotImg from "../assets/undraw_forgot-password_odai.png";
 
 const ForgotPassword = () => {
   const location = useLocation();
@@ -24,18 +25,18 @@ const ForgotPassword = () => {
   }, []);
 
   return (
-    <section className=" p-10  my-16 shadow-md rounded-lg overflow-hidden max-w-5xl mx-auto w-full flex flex-col md:flex-row ">
+    <section className="p-10 my-16 shadow-md rounded-lg overflow-hidden max-w-5xl mx-auto w-full flex flex-col md:flex-row">
       {/* Image Section */}
       <div className="w-full md:w-1/2 flex justify-center">
         <img
-          src="/src/assets/undraw_forgot-password_odai.png" 
+          src={forgotImg}
           alt="Forgot Password Illustration"
           className="w-full max-w-sm"
         />
       </div>
 
       {/* Form Section */}
-      <div className="w-full md:w-1/2  shadow-md rounded-lg p-6">
+      <div className="w-full md:w-1/2 shadow-md rounded-lg p-6">
         <h2 className="text-2xl font-bold mb-6 text-center text-primary">
           Reset Password
         </h2>

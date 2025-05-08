@@ -1,7 +1,8 @@
 import React from "react";
 import { Briefcase, Search, CheckCircle } from "lucide-react";
-import { Link } from "react-router";
+import { Link } from "react-router"; 
 import { motion } from "framer-motion";
+import heroImage from "../assets/ant-rozetsky-HXOllTSwrpM-unsplash.jpg"; 
 
 const Hero = () => {
   return (
@@ -25,7 +26,7 @@ const Hero = () => {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
             <Link to="/about">
-              <button className="px-6 py-3 border border-[#003366] btn text-accent rounded-md hover:bg-[#003366]   transition">
+              <button className="px-6 py-3 border border-[#003366] btn text-accent rounded-md hover:bg-[#003366] transition">
                 Learn More
               </button>
             </Link>
@@ -40,7 +41,7 @@ const Hero = () => {
           transition={{ duration: 1 }}
         >
           <img
-            src="/src/assets/ant-rozetsky-HXOllTSwrpM-unsplash.jpg"
+            src={heroImage} 
             alt="Hero"
             className="w-full h-auto rounded-lg shadow-lg"
           />

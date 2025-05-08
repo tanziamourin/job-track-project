@@ -2,6 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Contexts/AuthContext";
 import { useNavigate } from "react-router";
 import toast from "react-hot-toast";
+import loginImg from "../assets/undraw_enter-password_1kl4 (1).png"; 
 
 const Login = () => {
   const { login, googleLogin } = useContext(AuthContext);
@@ -43,19 +44,21 @@ const Login = () => {
 
   return (
     <section className="flex justify-center items-center my-16 px-4">
-      <div className=" shadow-md rounded-lg overflow-hidden max-w-5xl w-full flex flex-col md:flex-row mt-5">
+      <div className="shadow-md rounded-lg overflow-hidden max-w-5xl w-full flex flex-col md:flex-row mt-5">
         {/* Image */}
-        <div className="flex p-8 items-center justify-center  ">
+        <div className="flex p-8 items-center justify-center">
           <img
-            src="/src/assets/undraw_enter-password_1kl4 (1).png"
+            src={loginImg} 
             alt="Login Illustration"
-            className="w-full h-auto rounded-2xl   max-w-sm"
+            className="w-full h-auto rounded-2xl max-w-sm"
           />
         </div>
 
         {/* Form */}
         <div className="p-8 w-full md:w-1/2">
-          <h2 className="text-3xl font-bold text-center mb-6  text-[#003366]">Welcome Back</h2>
+          <h2 className="text-3xl font-bold text-center mb-6 text-[#003366]">
+            Welcome Back
+          </h2>
           <form onSubmit={handleLogin} className="space-y-4 my-5">
             <input
               type="email"

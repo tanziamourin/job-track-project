@@ -2,6 +2,7 @@ import { useContext, useEffect, useState } from "react";
 import { AuthContext } from "../Contexts/AuthContext";
 import { useNavigate } from "react-router";
 import toast from "react-hot-toast";
+import registerImg from "../assets/undraw_forms_1ciz.png"; 
 
 const Register = () => {
   const { register, googleLogin } = useContext(AuthContext);
@@ -68,11 +69,11 @@ const Register = () => {
     <section className="flex justify-center items-center mt-10 px-4">
       <div className="shadow-md rounded-lg overflow-hidden max-w-5xl w-full flex flex-col md:flex-row">
         {/* Image Section */}
-        <div className="flex items-center justify-center p-6 ">
+        <div className="flex items-center justify-center p-6">
           <img
-            src="/src/assets/undraw_forms_1ciz.png"
+            src={registerImg} 
             alt="Register Illustration"
-            className="w-full h-auto rounded-2xl   max-w-sm"
+            className="w-full h-auto rounded-2xl max-w-sm"
           />
         </div>
 
@@ -137,7 +138,10 @@ const Register = () => {
           </form>
           <div className="text-center mt-4 text-sm">
             Already have an account?{" "}
-            <a href="/login" className="text-[#003366] font-medium hover:underline">
+            <a
+              href="/login"
+              className="text-[#003366] font-medium hover:underline"
+            >
               Login here
             </a>
           </div>
