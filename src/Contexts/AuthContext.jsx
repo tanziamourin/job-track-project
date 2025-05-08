@@ -18,7 +18,7 @@ const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  // ✅ Register new user
+  
   const register = async (email, password, name, photo) => {
     setLoading(true);
     await createUserWithEmailAndPassword(auth, email, password);
