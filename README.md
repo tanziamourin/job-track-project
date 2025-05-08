@@ -19,7 +19,7 @@ If you are developing a production application, we recommend using TypeScript wi
 
 You can view the live version of the project at:
 
-[https://your-live-url.com](https://your-live-url.com)
+https://job-track-project-1a445.web.app
 
 ## Purpose
 
