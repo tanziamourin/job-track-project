@@ -44,7 +44,7 @@ const Statistics = () => {
             key={index}
             className="bg-white dark:bg-gray-700 rounded-2xl p-6 shadow text-center hover:scale-105 transition-transform duration-300"
           >
-            <div className="text-4xl mb-4">{stat.icon}</div>
+            <div className="text-4xl mb-4 text-primary">{stat.icon}</div>
             <h3 className="text-3xl font-bold text-gray-900 dark:text-white">
               <CountUp end={stat.value} duration={3} />+
             </h3>

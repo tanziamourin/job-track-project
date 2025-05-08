@@ -13,7 +13,7 @@ const AppliedJobs = () => {
 
       <div className="">
         <p>You haven’t applied to any jobs yet.</p>
-        <Link to="/" className="btn hover:bg-[#003366]  mt-10  text-accent  ">
+        <Link to="/" className="px-6 py-3 my-10 border border-[#003366] btn text-accent rounded-md hover:bg-[#003366]   transition  ">
           Go to Home Page
         </Link>
       </div>
