@@ -1,19 +1,34 @@
 import { createContext, useEffect, useState } from "react";
 import {
+  auth
+} from "../firebase.config";
+import {
   onAuthStateChanged,
   signInWithEmailAndPassword,
+  createUserWithEmailAndPassword,
   signInWithPopup,
   GoogleAuthProvider,
   signOut,
   updateProfile,
 } from "firebase/auth";
-import { auth } from "../firebase.config";
 
 export const AuthContext = createContext();
 
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+
+  // ✅ Register new user
+  const register = async (email, password, name, photo) => {
+    setLoading(true);
+    await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(auth.currentUser, {
+      displayName: name,
+      photoURL: photo,
+    });
+    await refreshUser(); 
+    setLoading(false);
+  };
 
   const login = (email, password) => {
     setLoading(true);
@@ -31,11 +46,10 @@ const AuthProvider = ({ children }) => {
     return signOut(auth);
   };
 
-  // Function to update the user's profile
   const updateUserProfile = async (displayName, photoURL) => {
     try {
       await updateProfile(auth.currentUser, { displayName, photoURL });
-      await refreshUser(); 
+      await refreshUser();
     } catch (error) {
       console.error("Error updating profile:", error.message);
     }
@@ -43,8 +57,8 @@ const AuthProvider = ({ children }) => {
 
   const refreshUser = async () => {
     const currentUser = auth.currentUser;
-    await currentUser.reload(); 
-    setUser(auth.currentUser); 
+    await currentUser?.reload();
+    setUser(auth.currentUser);
   };
 
   useEffect(() => {
@@ -59,10 +73,11 @@ const AuthProvider = ({ children }) => {
     <AuthContext.Provider
       value={{
         user,
+        loading,
+        register, 
         login,
         googleLogin,
         logout,
-        loading,
         refreshUser,
         updateUserProfile,
       }}
