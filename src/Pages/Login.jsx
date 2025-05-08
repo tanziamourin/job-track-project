@@ -37,61 +37,75 @@ const Login = () => {
     navigate("/forgot-password", { state: { email: formData.email } });
   };
 
-       useEffect(() => {
-              document.title = "Login | JobTrack";
-            }, []);
+  useEffect(() => {
+    document.title = "Login | JobTrack";
+  }, []);
 
   return (
-    <section className="max-w-md mx-auto p-6 rounded-lg shadow-md bg-white mt-10">
-      <h2 className="text-3xl font-bold text-center mb-6 text-[#003366]">Welcome Back</h2>
-      <form onSubmit={handleLogin} className="space-y-4">
-        <input
-          type="email"
-          name="email"
-          placeholder="Email"
-          onChange={handleChange}
-          className="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#003366]"
-          required
-        />
-        <input
-          type="password"
-          name="password"
-          placeholder="Password"
-          onChange={handleChange}
-          className="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-[#003366]"
-          required
-        />
-        <div className="text-right text-sm">
-          <button
-            type="button"
-            onClick={handleForgotPassword}
-            className="text-[#003366] hover:underline"
-          >
-            Forgot Password?
-          </button>
+    <section className="flex justify-center items-center my-16 px-4">
+      <div className=" shadow-md rounded-lg overflow-hidden max-w-5xl w-full flex flex-col md:flex-row mt-5">
+        {/* Image */}
+        <div className="flex p-8 items-center justify-center  ">
+          <img
+            src="/src/assets/undraw_enter-password_1kl4 (1).png"
+            alt="Login Illustration"
+            className="w-full h-auto rounded-2xl   max-w-sm"
+          />
         </div>
-        <button
-          type="submit"
-          className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
-        >
-          Login
-        </button>
-        <button
-          type="button"
-          onClick={handleGoogle}
-          className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
-        >
-          Login with Google
-        </button>
-      </form>
-      <div className="text-center mt-4 text-sm">
-        Don’t have an account?{" "}
-        <a
-          href="/register"
-          className="text-[#003366] font-medium hover:underline"
-        >
-          Register here
-        </a>
+
+        {/* Form */}
+        <div className="p-8 w-full md:w-1/2">
+          <h2 className="text-3xl font-bold text-center mb-6  text-[#003366]">Welcome Back</h2>
+          <form onSubmit={handleLogin} className="space-y-4 my-5">
+            <input
+              type="email"
+              name="email"
+              placeholder="Email"
+              onChange={handleChange}
+              className="w-full p-4 border-b-4 rounded focus:outline-none focus:ring-2 focus:ring-[#003366]"
+              required
+            />
+            <input
+              type="password"
+              name="password"
+              placeholder="Password"
+              onChange={handleChange}
+              className="w-full p-3 border-b-4 rounded focus:outline-none focus:ring-2 focus:ring-[#003366]"
+              required
+            />
+            <div className="text-right text-sm">
+              <button
+                type="button"
+                onClick={handleForgotPassword}
+                className="text-[#003366] hover:underline"
+              >
+                Forgot Password?
+              </button>
+            </div>
+            <button
+              type="submit"
+              className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
+            >
+              Login
+            </button>
+            <button
+              type="button"
+              onClick={handleGoogle}
+              className="w-full bg-[#003366] hover:bg-[#005599] text-white p-3 rounded transition"
+            >
+              Login with Google
+            </button>
+          </form>
+          <div className="text-center mt-4 text-sm">
+            Don’t have an account?{" "}
+            <a
+              href="/register"
+              className="text-[#003366] font-medium hover:underline"
+            >
+              Register here
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );
