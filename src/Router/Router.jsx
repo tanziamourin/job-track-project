@@ -3,14 +3,12 @@ import MainLayout from "../Layout/MainLayout";
 import Home from "../Pages/Home";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
-
 import MyProfile from "../Pages/MyProfile";
 import CareerTips from "../Pages/CareerTips";
 import NotFound from "../Pages/NotFound";
 import CompanyList from "../Pages/CompanyList";
 import About from "../Pages/About";
 import Hero from "../Components/Hero";
-
 import ForgotPassword from "../Pages/ForgotPassword";
 import AppliedJobs from "../Pages/AppliedJobs";
 import CustomerReviews from "../Pages/CustomerReviews";
@@ -19,7 +17,7 @@ import Statistics from "../Components/Statistics";
 export const router = createBrowserRouter([
   {
     path: "/",
-    element: <MainLayout />,
+   Component : MainLayout,
     errorElement: <NotFound />,
     children: [
       {

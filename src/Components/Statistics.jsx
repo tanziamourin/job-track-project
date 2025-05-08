@@ -1,4 +1,4 @@
-// src/components/Statistics.jsx
+
 import React from "react";
 import CountUp from "react-countup";
 

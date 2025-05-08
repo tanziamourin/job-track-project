@@ -9,11 +9,6 @@ import { router } from './Router/Router';
 import { Toaster } from "react-hot-toast";
 import { HelmetProvider } from 'react-helmet-async';
 
-export const metadata = {
-  title: 'JobTrack | Find Your Dream Job',
-  description: 'Explore top job opportunities and career tips with JobTrack.',
-  keywords: ['jobs', 'career', 'JobTrack'],
-};
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>

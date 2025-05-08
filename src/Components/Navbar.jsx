@@ -122,7 +122,7 @@ const Navbar = () => {
 
   return (
     <nav className=" shadow-sm px-6 py-4 flex justify-between items-center relative z-50">
-      {/* Logo without animation */}
+      {/* Logo */}
       <div>
         <Link to="/" className="text-xl font-bold text-primary font-raleway">
           <span className="text-primary">JOB</span>
