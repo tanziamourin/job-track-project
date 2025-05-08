@@ -1,9 +1,8 @@
 import React, { useContext, useEffect, useState } from "react";
-import { Link, NavLink, useNavigate } from "react-router";
+import { Link, NavLink, useNavigate } from "react-router-dom";
 import { AuthContext } from "../Contexts/AuthContext";
 import { updateProfile } from "firebase/auth";
 import { HiLogout } from "react-icons/hi";
-
 import toast from "react-hot-toast";
 import { auth } from "../firebase.config";
 
@@ -12,12 +11,13 @@ const MyProfile = () => {
     document.title = "My Profile | JobTrack";
   }, []);
 
-  const { user, logout } = useContext(AuthContext);
+  const { user, logout, refreshUser } = useContext(AuthContext);
   const [isEditing, setIsEditing] = useState(false);
   const [name, setName] = useState(user?.displayName || "");
   const [photoURL, setPhotoURL] = useState(user?.photoURL || "");
   const navigate = useNavigate();
 
+  // Handle the profile update
   const handleUpdateProfile = async (e) => {
     e.preventDefault();
     try {
@@ -25,8 +25,9 @@ const MyProfile = () => {
         displayName: name,
         photoURL: photoURL,
       });
-      toast.success("Profile updated successfully");
-      setIsEditing(false);
+      toast.success("Profile updated successfully!");
+      setIsEditing(false); 
+      refreshUser();
     } catch (error) {
       toast.error("Error updating profile: " + error.message);
     }
@@ -58,14 +59,12 @@ const MyProfile = () => {
   return (
     <div className="max-w-md mx-auto mt-10 p-6 bg-white shadow-md rounded-md">
       <h2 className="text-2xl font-bold mb-6 text-center">My Profile</h2>
-
       <div className="flex flex-col items-center mb-6">
         <img
           src={user.photoURL || "/default-user.png"}
           alt="Profile"
           className="w-24 h-24 rounded-full object-cover border-2 border-amber-500 mb-4"
         />
-
         {!isEditing ? (
           <>
             <h3 className="text-xl font-semibold">
@@ -74,27 +73,23 @@ const MyProfile = () => {
             <p className="text-sm text-gray-500">{user.email}</p>
             <button
               onClick={() => setIsEditing(true)}
-              className="mt-4 px-4 py-2  rounded  bg-[#003366] hover:bg-[#005599] text-white "
+              className="mt-4 px-4 py-2 rounded bg-[#003366] hover:bg-[#005599] text-white"
             >
               Edit Profile
             </button>
-            <NavLink
+            <button
               onClick={handleLogout}
-              className="mt-2 px-4 py-2 bg-[#003366] hover:bg-[#005599] text-white rounded "
+              className="mt-2 px-4 py-2 bg-[#003366] hover:bg-[#005599] text-white rounded"
             >
               <span className="flex gap-1">
-                {" "}
-                Logout <HiLogout className="mt-1 " />
+                Logout <HiLogout className="mt-1" />
               </span>
-            </NavLink>
+            </button>
           </>
         ) : (
           <form onSubmit={handleUpdateProfile} className="w-full space-y-4">
             <div>
-              <label
-                htmlFor="name"
-                className="block text-sm text-gray-700 mb-1"
-              >
+              <label htmlFor="name" className="block text-sm text-gray-700 mb-1">
                 Name
               </label>
               <input
@@ -106,10 +101,7 @@ const MyProfile = () => {
               />
             </div>
             <div>
-              <label
-                htmlFor="photoURL"
-                className="block text-sm text-gray-700 mb-1"
-              >
+              <label htmlFor="photoURL" className="block text-sm text-gray-700 mb-1">
                 Photo URL
               </label>
               <input
@@ -129,7 +121,7 @@ const MyProfile = () => {
               </button>
               <button
                 type="button"
-                onClick={() => setIsEditing(false)}
+                onClick={() => setIsEditing(false)} 
                 className="px-4 py-2 bg-gray-200 text-gray-700 rounded hover:bg-gray-300"
               >
                 Cancel

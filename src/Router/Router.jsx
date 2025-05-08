@@ -13,58 +13,77 @@ import ForgotPassword from "../Pages/ForgotPassword";
 import AppliedJobs from "../Pages/AppliedJobs";
 import CustomerReviews from "../Pages/CustomerReviews";
 import Statistics from "../Components/Statistics";
+import PrivateRoutes from "../Router/PrivateRoutes";
+import CompanyDetails from "../Pages/CompanyDetails";
 
 export const router = createBrowserRouter([
   {
     path: "/",
-   Component : MainLayout,
+    element: <MainLayout />,
     errorElement: <NotFound />,
     children: [
       {
         index: true,
         path: "/",
-        Component: Home,
+        element: <Home />,
       },
       {
         path: "/login",
-        Component: Login,
+        element: <Login />,
       },
+     
       {
         path: "/register",
-        Component: Register,
+        element: <Register />,
       },
-      { path: "/forgot-password", Component: ForgotPassword },
+      {
+        path: "/forgot-password",
+        element: <ForgotPassword />,
+      },
       {
         path: "/hero",
-        Component: Hero,
+        element: <Hero />,
       },
       {
         path: "/about",
-        Component: About,
+        element: <About />,
       },
       {
-        path: "/companies",
-        Component: CompanyList,
+        path : "company-list",
+        element : <CompanyList></CompanyList>
+      },
+      {
+        path: "/company/:id",
+        element: (
+          <PrivateRoutes>
+            <CompanyDetails />
+          </PrivateRoutes>
+        ),
       },
       {
         path: "/my-profile",
-        Component: MyProfile,
+        element: (
+          <PrivateRoutes>
+            <MyProfile></MyProfile>
+          </PrivateRoutes>
+        ),
       },
       {
         path: "/career-tips",
-        Component: CareerTips,
+        element: <CareerTips />,
       },
+    
       {
         path: "/applied-jobs",
-        Component: AppliedJobs,
+        element: <AppliedJobs />,
       },
       {
         path: "/customer-reviews",
-        Component: CustomerReviews,
+        element: <CustomerReviews />,
       },
       {
         path: "/statistics",
-        Component: Statistics,
+        element: <Statistics />,
       },
     ],
   },

@@ -5,6 +5,7 @@ import CompanyList from "./CompanyList";
 import CustomerReviews from "./CustomerReviews";
 import Statistics from "../Components/Statistics";
 
+
 const Home = () => {
   useEffect(() => {
     document.title = "Home | JobTrack";
@@ -12,7 +13,8 @@ const Home = () => {
   return (
     <div>
       <Hero></Hero>
-      <CompanyList></CompanyList>
+      <CompanyList></CompanyList> 
+      
       <CustomerReviews></CustomerReviews>
       <Statistics></Statistics>
     </div>
